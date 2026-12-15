@@ -1,0 +1,19 @@
+# Local build products
+/.venv/
+__pycache__/
+.DS_Store
+/bake/
+/cut/
+/whale
+/bakeclouds
+/poster
+/*.ppm
+/proof.png
+/eye.png
+/*.mp4
+/Whalebound-Poster.png
+/Whalebound-Score.flac
+/Whalebound-Source.zip
+/*.csv
+/audio/*.wav
+/audio/used.json
