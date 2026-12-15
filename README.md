@@ -6,11 +6,25 @@
 
 20 秒无对白三维动画 · 2560 × 1080 · 60 fps · Rec.709 · 48 kHz 立体声
 
-这个工程收录了影片、海报和音乐的制作源码与素材。成片单独提供。包内已有天空绘景、仪表纹理、片名字标、用到的乐器采样和可编辑的 MIDI。模型、动作、灯光、云层和音效由代码生成。安装好编译器和下面列出的依赖后，可以离线制作，无需 Houdini 或独立显卡。
+## 影片与下载
+
+| 下载 | 内容 | 文件大小 |
+| --- | --- | ---: |
+| [收藏版 MP4](https://github.com/SJMAHAHA/Whalebound/raw/refs/heads/main/media/Whalebound.mp4) | 2560 × 1080 · 60 fps | 113.1 MB |
+| [分享版 MP4](https://github.com/SJMAHAHA/Whalebound/raw/refs/heads/main/media/Whalebound-Share.mp4) | 1920 × 810 · 60 fps | 22.8 MB |
+| [海报 PNG](https://github.com/SJMAHAHA/Whalebound/raw/refs/heads/main/media/Whalebound-Poster.png) | 2400 × 3600 | 12.8 MB |
+| [配乐 FLAC](https://github.com/SJMAHAHA/Whalebound/raw/refs/heads/main/media/Whalebound-Score.flac) | A Needle for the Sky · 24 bit / 48 kHz | 3.5 MB |
+| [原始工程 ZIP](https://github.com/SJMAHAHA/Whalebound/raw/refs/heads/main/media/Whalebound-Source.zip) | 源码、绘景、乐器采样、MIDI 与制作说明 | 36.8 MB |
+
+五个原文件都保存在 [media](media/) 目录，可用 [SHA-256 校验清单](media/SHA256SUMS.txt) 核对下载结果。收藏版使用 Git LFS 存储。上表可直接下载完整 MP4。通过 Git 克隆后，若收藏版只有 134 字节，请安装 [Git LFS](https://git-lfs.com/)，在仓库目录执行 `git lfs install --local` 和 `git lfs pull`。
+
+## 制作工程
+
+工程包内已有天空绘景、仪表纹理、片名字标、用到的乐器采样和可编辑的 MIDI。模型、动作、灯光、云层和音效由代码生成。安装好编译器和下面列出的依赖后，可以离线制作，无需 Houdini 或独立显卡。
 
 ## 从一帧开始
 
-在解压后的 `Whalebound` 目录打开终端。先准备 C++20 编译器、GNU Make、Bash、Python 3 和 FFmpeg。FFmpeg 需要有 `ffprobe`、`zscale` 及 `libx264`、`ffv1`、`aac`、`flac` 编码器。制作环境使用 Debian 13、GCC 14.2、FFmpeg 7.1.5、Python 3.12、NumPy 2.3.5 和 SciPy 1.17.0。
+在克隆或解压得到的 `Whalebound` 目录打开终端。先准备 C++20 编译器、GNU Make、Bash、Python 3 和 FFmpeg。FFmpeg 需要有 `ffprobe`、`zscale` 及 `libx264`、`ffv1`、`aac`、`flac` 编码器。制作环境使用 Debian 13、GCC 14.2、FFmpeg 7.1.5、Python 3.12、NumPy 2.3.5 和 SciPy 1.17.0。
 
 ```bash
 python3 -m venv .venv
